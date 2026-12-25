@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+!env.example
+google-services.json
+GoogleService-Info.plist
+*.keystore
+*.jks
+*.p12
+*.pem
+serviceAccountKey*.json
+
+# IDE & OS
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs & Build Outputs
+*.log
+dist/
+build/
+coverage/
+entalk-frontend/android/app/build/
+entalk-frontend/android/.gradle/
